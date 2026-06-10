@@ -11,3 +11,211 @@
 {"level":"error","message":"403 POST /api/players - Access denied. Only Super Admin can create players.","service":"pro-talent-connect","timestamp":"2026-03-11 15:03:34"}
 {"level":"error","message":"400 POST /api/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-03-11 15:03:36"}
 {"level":"error","message":"401 POST /api/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-03-11 15:03:41"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:28:01"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:28:52"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:31:12"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:31:39"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:32:58"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:34:21"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:35:20"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:36:21"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:38:07"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:38:55"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:39:47"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:49:41"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:50:18"}
+{"level":"error","message":"503 POST /api/otp/send-password-otp - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-08 21:51:15"}
+{"level":"error","message":"401 POST /api/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 22:39:00"}
+{"level":"error","message":"403 POST /api/players - Access denied. Only Super Admin can create players.","service":"pro-talent-connect","timestamp":"2026-04-09 22:40:15"}
+{"level":"error","message":"400 POST /api/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 22:40:18"}
+{"level":"error","message":"401 POST /api/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 22:40:25"}
+{"level":"error","message":"403 POST /api/players - Access denied. Only Super Admin can create players.","service":"pro-talent-connect","timestamp":"2026-04-09 22:40:49"}
+{"level":"error","message":"400 POST /api/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 22:40:52"}
+{"level":"error","message":"401 POST /api/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 22:40:59"}
+{"level":"error","message":"404 GET /api/players - Route /api/players not found","service":"pro-talent-connect","timestamp":"2026-04-09 22:48:44"}
+{"level":"error","message":"404 GET /api/dashboard/stats - Route /api/dashboard/stats not found","service":"pro-talent-connect","timestamp":"2026-04-09 22:48:49"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 22:52:28"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 22:52:34"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 22:53:11"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 22:53:18"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 22:53:37"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 22:53:44"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 22:54:20"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 22:54:27"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 23:00:54"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 23:01:02"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 23:03:02"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 23:03:09"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 23:07:43"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 23:07:52"}
+{"level":"error","message":"404 GET /api/players?limit=100 - Route /api/players?limit=100 not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:26:30"}
+{"level":"error","message":"404 GET /api/players?limit=100 - Route /api/players?limit=100 not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:26:30"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 23:28:11"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 23:28:18"}
+{"level":"error","message":"404 PUT /api/v1/services/6998764c1908a8e9b1e69ed6 - Service not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:28:54"}
+{"level":"error","message":"404 GET /api/v1/services/6998764c1908a8e9b1e69ed6 - Service not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:30:08"}
+{"level":"error","message":"404 GET /favicon.ico - Route /favicon.ico not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:30:09"}
+{"level":"error","message":"404 GET /api/players?limit=100 - Route /api/players?limit=100 not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:30:21"}
+{"level":"error","message":"404 GET /api/players?limit=100 - Route /api/players?limit=100 not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:30:21"}
+{"level":"error","message":"404 GET /api/players?limit=100 - Route /api/players?limit=100 not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:31:49"}
+{"level":"error","message":"404 GET /api/players?limit=100 - Route /api/players?limit=100 not found","service":"pro-talent-connect","timestamp":"2026-04-09 23:31:49"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-09 23:45:39"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-09 23:45:45"}
+{"level":"error","message":"503 POST /api/v1/auth/register - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-10 08:31:54"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 08:31:57"}
+{"level":"error","message":"503 POST /api/v1/auth/register - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-10 08:32:30"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 08:32:34"}
+{"level":"error","message":"503 POST /api/v1/auth/register - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-10 08:33:25"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 08:33:30"}
+{"level":"error","message":"503 POST /api/v1/auth/register - Failed to send OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-10 08:34:00"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 08:35:25"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 08:37:38"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-10 08:37:48"}
+{"level":"error","message":"500 GET /api/v1/about - getaddrinfo ENOTFOUND ac-jpjoszg-shard-00-01.ccvzjug.mongodb.net","service":"pro-talent-connect","timestamp":"2026-04-10 08:53:29"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-10 08:58:57"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 08:59:04"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-10 09:05:21"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 09:05:28"}
+{"level":"error","message":"400 PATCH /api/v1/admins/69d8705deea90eb1028616d4/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-04-10 09:07:02"}
+{"level":"error","message":"403 PATCH /api/v1/admins/69d8705eeea90eb1028616e7/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-04-10 09:07:03"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-10 09:07:12"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 09:07:21"}
+{"level":"error","message":"503 POST /api/v1/admins - Failed to send activation OTP. Please try again.","service":"pro-talent-connect","timestamp":"2026-04-10 09:08:34"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-10 09:10:28"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 09:10:35"}
+{"level":"error","message":"400 PATCH /api/v1/admins/69d87138401c06d11d6fe6b4/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-04-10 09:10:41"}
+{"level":"error","message":"403 PATCH /api/v1/admins/69d87139401c06d11d6fe6c7/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-04-10 09:10:41"}
+{"level":"error","message":"400 POST /api/v1/auth/activate-admin - Invalid or expired activation request","service":"pro-talent-connect","timestamp":"2026-04-10 09:16:33"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-10 09:31:30"}
+{"level":"error","message":"400 PATCH /api/v1/admins/69d8761f382985e7c1a66f91/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-04-10 09:31:35"}
+{"level":"error","message":"403 PATCH /api/v1/admins/69d8761f382985e7c1a66fa4/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-04-10 09:31:36"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 09:31:41"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-04-10 11:36:15"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-04-10 11:36:22"}
+{"level":"error","message":"400 PATCH /api/v1/admins/69d89362dbf25459ad1a5c3e/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-04-10 11:36:26"}
+{"level":"error","message":"403 PATCH /api/v1/admins/69d89362dbf25459ad1a5c51/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-04-10 11:36:27"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:45:05"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:45:06"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:45:06"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:45:06"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:45:33"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:45:34"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:45:38"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:45:41"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:47:15"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:47:15"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:47:16"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:47:16"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:47:32"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:47:32"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:47:32"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:47:40"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:49:10"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:49:10"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:49:10"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:49:10"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:49:28"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:49:31"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:49:32"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:49:34"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:50:28"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:50:28"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:50:29"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:50:30"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:50:51"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:50:53"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:50:54"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:51:01"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:52:26"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:52:26"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:52:26"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:52:27"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:52:46"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:52:48"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:52:51"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:52:53"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:53:41"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:53:41"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:53:41"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:53:41"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:53:59"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:54:01"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:54:03"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:54:06"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:57:17"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:57:17"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:57:17"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:57:18"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:57:35"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:57:38"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:57:39"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 16:57:41"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:00:44"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:00:44"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:00:44"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:00:44"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:00:57"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:00:58"}
+{"level":"error","message":"500 GET /api/v1/blogs?limit=100 - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:01:01"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:01:08"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:01:13"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:05:36"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:05:36"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:05:36"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:05:36"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:05:48"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:05:48"}
+{"level":"error","message":"500 GET /api/v1/blogs?limit=100 - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:05:51"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:05:56"}
+{"level":"error","message":"500 GET /api/v1/about - Not allowed by CORS: http://127.0.0.1:4173","service":"pro-talent-connect","timestamp":"2026-04-18 17:06:00"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 18:26:53"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 18:27:48"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 18:28:08"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 18:28:43"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 18:29:15"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 18:29:51"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 18:30:46"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-08 19:12:22"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 19:17:28"}
+{"level":"error","message":"400 PATCH /api/v1/admins/6a26caf0b487ef6cf9735200/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-06-08 19:30:17"}
+{"level":"error","message":"400 PUT /api/v1/about/partners - Partners must be provided as an array","service":"pro-talent-connect","timestamp":"2026-06-08 19:30:18"}
+{"level":"error","message":"403 PATCH /api/v1/admins/6a26caf1b487ef6cf9735213/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-06-08 19:30:19"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 19:30:20"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-08 19:30:23"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-08 19:51:46"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 19:51:54"}
+{"level":"error","message":"400 PATCH /api/v1/admins/6a26d007cafb8ad9b63de306/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-06-08 19:52:00"}
+{"level":"error","message":"403 PATCH /api/v1/admins/6a26d008cafb8ad9b63de319/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-06-08 19:52:01"}
+{"level":"error","message":"400 PUT /api/v1/about/partners - Partners must be provided as an array","service":"pro-talent-connect","timestamp":"2026-06-08 19:52:07"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-08 19:58:22"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-08 19:58:33"}
+{"level":"error","message":"400 PATCH /api/v1/admins/6a26d196b51fdd00013204a9/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-06-08 19:58:39"}
+{"level":"error","message":"403 PATCH /api/v1/admins/6a26d197b51fdd00013204bc/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-06-08 19:58:40"}
+{"level":"error","message":"400 PUT /api/v1/about/partners - Partners must be provided as an array","service":"pro-talent-connect","timestamp":"2026-06-08 19:58:49"}
+{"level":"error","message":"500 GET /api/v1/contact/enquiries - Connection pool for ac-jpjoszg-shard-00-02.ccvzjug.mongodb.net:27017 was cleared because another operation failed with: \"connect ETIMEDOUT 159.41.183.232:27017\"","service":"pro-talent-connect","timestamp":"2026-06-08 20:34:36"}
+{"level":"error","message":"500 GET /api/v1/contact/profile-requests - Connection pool for ac-jpjoszg-shard-00-02.ccvzjug.mongodb.net:27017 was cleared because another operation failed with: \"connect ETIMEDOUT 159.41.183.232:27017\"","service":"pro-talent-connect","timestamp":"2026-06-08 20:34:36"}
+{"level":"error","message":"500 GET /api/v1/dashboard/stats - connect ETIMEDOUT 159.41.183.232:27017","service":"pro-talent-connect","timestamp":"2026-06-08 20:34:36"}
+{"level":"error","message":"400 PATCH /api/v1/admins/6a28df4ac1100afaed20689c/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-06-10 09:21:39"}
+{"level":"error","message":"400 PUT /api/v1/about/partners - Partners must be provided as an array","service":"pro-talent-connect","timestamp":"2026-06-10 09:21:40"}
+{"level":"error","message":"403 PATCH /api/v1/admins/6a28df4cc1100afaed2068af/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-06-10 09:21:41"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-10 09:21:44"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-10 09:21:46"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-10 09:22:06"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-10 10:33:50"}
+{"level":"error","message":"400 PATCH /api/v1/admins/6a28f03910bac46bf178c7ed/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-06-10 10:33:53"}
+{"level":"error","message":"403 PATCH /api/v1/admins/6a28f03910bac46bf178c800/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-06-10 10:33:54"}
+{"level":"error","message":"400 PUT /api/v1/about/partners - Partners must be provided as an array","service":"pro-talent-connect","timestamp":"2026-06-10 10:33:58"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-10 10:34:09"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-10 10:34:32"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-10 10:34:39"}
+{"level":"error","message":"400 PATCH /api/v1/admins/6a28f06dbd57101d03ec9b65/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-06-10 10:34:46"}
+{"level":"error","message":"403 PATCH /api/v1/admins/6a28f06ebd57101d03ec9b78/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-06-10 10:34:46"}
+{"level":"error","message":"400 PUT /api/v1/about/partners - Partners must be provided as an array","service":"pro-talent-connect","timestamp":"2026-06-10 10:34:50"}
+{"level":"error","message":"400 POST /api/v1/players - Duplicate playerId or email","service":"pro-talent-connect","timestamp":"2026-06-10 10:35:39"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-10 10:35:47"}
+{"level":"error","message":"400 PATCH /api/v1/admins/6a28f0aff7764db79f0e050a/withdraw-invite - Only pending invites can be withdrawn","service":"pro-talent-connect","timestamp":"2026-06-10 10:35:52"}
+{"level":"error","message":"403 PATCH /api/v1/admins/6a28f0b0f7764db79f0e051d/withdraw-invite - Cannot withdraw your own account invite","service":"pro-talent-connect","timestamp":"2026-06-10 10:35:52"}
+{"level":"error","message":"400 PUT /api/v1/about/partners - Partners must be provided as an array","service":"pro-talent-connect","timestamp":"2026-06-10 10:36:02"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-10 10:39:48"}
+{"level":"error","message":"401 POST /api/v1/auth/login - Invalid email or password","service":"pro-talent-connect","timestamp":"2026-06-10 10:40:29"}
+{"level":"error","message":"404 GET /favicon.ico - Route /favicon.ico not found","service":"pro-talent-connect","timestamp":"2026-06-10 10:53:34"}

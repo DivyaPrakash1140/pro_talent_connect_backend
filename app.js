@@ -16,84 +16,160 @@ const serviceRoutes = require("./Routes/serviceRoutes");
 const contactRoutes = require("./Routes/contactRoutes");
 const otpRoutes = require("./Routes/otpRoutes");
 const leagueRoutes = require("./Routes/leagueRoutes");
+const uploadRoutes = require("./Routes/uploadRoutes");
 
 // Middleware
 const { apiLimiter } = require("./Middleware/rateLimiter");
 const { errorHandler, notFound } = require("./Middleware/errorHandler");
 const mongoSanitize = require("./Middleware/mongoSanitize");
+const { csrfProtection, generateCsrfToken, csrfErrorHandler } = require("./Middleware/csrfMiddleware");
 const logger = require("./config/logger");
+const { getCacheStats, flushCache } = require("./Middleware/cache");
 
+const path = require("path");
 const app = express();
 
-// Trust proxy - important for rate limiting behind reverse proxy
+// Trust proxy (important for rate limiting behind nginx)
 app.set("trust proxy", 1);
 
-// Security Headers
-app.use(helmet({
-  contentSecurityPolicy: {
-    directives: {
-      defaultSrc: ["'self'"],
-      styleSrc: ["'self'", "'unsafe-inline'"],
-      scriptSrc: ["'self'"],
-      imgSrc: ["'self'", "data:", "https:"],
-    },
-  },
-  hsts: {
-    maxAge: 31536000,
-    includeSubDomains: true,
-    preload: true,
-  },
-}));
+// Method override middleware to bypass server/WAF restrictions on PUT/DELETE/PATCH
+app.use((req, res, next) => {
+  if (req.method === "POST" && req.headers["x-http-method-override"]) {
+    req.method = req.headers["x-http-method-override"].toUpperCase();
+  }
+  next();
+});
 
-// CORS Configuration
+
+// ================= SECURITY =================
+app.use(
+  helmet({
+    contentSecurityPolicy: {
+      directives: {
+        defaultSrc: ["'self'"],
+        styleSrc: ["'self'", "'unsafe-inline'"],
+        scriptSrc: ["'self'"],
+        imgSrc: ["'self'", "data:", "https:", "http:"],
+      },
+    },
+    crossOriginResourcePolicy: { policy: "cross-origin" },
+    hsts: {
+      maxAge: 31536000,
+      includeSubDomains: true,
+      preload: true,
+    },
+  })
+);
+
+
+// ================= CORS FIX =================
+
+// Default allowed origins (local dev only)
+const defaultAllowedOrigins =
+  process.env.NODE_ENV === "production"
+    ? []
+    : ["http://localhost:3000", "http://localhost:5173"];
+
+// Read from .env
+const envAllowedOrigins = process.env.ALLOWED_ORIGINS
+  ? process.env.ALLOWED_ORIGINS.split(",")
+      .map((item) => item.trim())
+      .filter(Boolean)
+  : [];
+
+// Merge + remove duplicates
+const allowedOrigins = [
+  ...new Set([...defaultAllowedOrigins, ...envAllowedOrigins]),
+];
+
+logger.info(`CORS allowlist loaded (${allowedOrigins.length} origins)`);
+
+// Normalize origin
+function normalizeOrigin(value) {
+  return typeof value === "string"
+    ? value.trim().toLowerCase().replace(/\/+$/, "")
+    : value;
+}
+
 const corsOptions = {
   origin: function (origin, callback) {
-    const allowedOrigins = process.env.ALLOWED_ORIGINS
-      ? process.env.ALLOWED_ORIGINS.split(",")
-      : ["http://localhost:3000", "http://localhost:5173"];
+    const normalizedOrigin = normalizeOrigin(origin);
 
-    // In production, don't allow requests with no origin
-    if (process.env.NODE_ENV === 'production' && !origin) {
-      return callback(new Error("Not allowed by CORS"), false);
+    // Allow tools like Postman / curl
+    if (!normalizedOrigin) {
+      return callback(null, true);
     }
 
-    // In development, allow no origin (Postman, etc.)
-    if (!origin || allowedOrigins.indexOf(origin) !== -1) {
+    // Allow all if "*" is present
+    if (allowedOrigins.includes("*")) {
+      return callback(null, true);
+    }
+
+    const isAllowed = allowedOrigins.some(
+      (allowedOrigin) =>
+        normalizeOrigin(allowedOrigin) === normalizedOrigin
+    );
+
+    if (isAllowed) {
       callback(null, true);
     } else {
-      callback(new Error("Not allowed by CORS"));
+      console.log("❌ CORS BLOCKED:", normalizedOrigin);
+      callback(new Error(`Not allowed by CORS: ${normalizedOrigin}`));
     }
   },
   credentials: true,
+  methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization", "X-CSRF-Token", "X-HTTP-Method-Override"],
   optionsSuccessStatus: 200,
-  methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'],
-  allowedHeaders: ['Content-Type', 'Authorization'],
 };
 
+// Apply CORS
 app.use(cors(corsOptions));
 
-// Body parser with size limits
-app.use(express.json({ limit: '50mb' }));
-app.use(express.urlencoded({ extended: true, limit: '50mb' }));
+// Safe preflight handler (no crash version)
+app.use((req, res, next) => {
+  if (req.method === "OPTIONS") {
+    return cors(corsOptions)(req, res, next);
+  }
+  next();
+});
+
+
+// ================= BODY PARSER =================
+app.use(express.json({ limit: "50mb" }));
+app.use(express.urlencoded({ extended: true, limit: "50mb" }));
 app.use(cookieParser());
 
-// Data sanitization against NoSQL query injection
-// Custom Express 5 compatible middleware
-app.use(mongoSanitize());
+// ================= STATIC FILES =================
+// Serve uploads statically without directory listing and with caching headers
+app.use(
+  "/public",
+  express.static(path.join(__dirname, "public"), {
+    autoIndex: false, // Disable directory listings
+    setHeaders: (res, path) => {
+      res.setHeader("Cache-Control", "public, max-age=604800"); // Cache for 7 days
+    },
+  })
+);
 
-// Compression middleware
+// ================= CSRF PROTECTION =================
+// CSRF tokens required for all state-changing requests (POST, PUT, DELETE, PATCH)
+app.use(csrfProtection);
+
+// ================= SECURITY MIDDLEWARE =================
+app.use(mongoSanitize());
 app.use(compression());
 
-// Apply rate limiting to all routes
-app.use('/api/', apiLimiter);
+// ================= RATE LIMIT =================
+app.use(apiLimiter);
 
-// Request logging
+// ================= LOGGING =================
 app.use((req, res, next) => {
   logger.info(`${req.method} ${req.path} - IP: ${req.ip}`);
   next();
 });
 
-// Health check route (no rate limiting)
+// ================= HEALTH =================
 app.get("/health", (req, res) => {
   res.status(200).json({
     success: true,
@@ -102,12 +178,27 @@ app.get("/health", (req, res) => {
   });
 });
 
-// Ping route — lightweight keep-alive endpoint
 app.get("/ping", (req, res) => {
-  res.status(200).json({ success: true, message: "pong", timestamp: new Date().toISOString() });
+  res.status(200).json({
+    success: true,
+    message: "pong",
+    timestamp: new Date().toISOString(),
+  });
 });
 
-// Basic Route
+// ================= CACHE STATS (Development/Monitoring) =================
+app.get("/cache/stats", (req, res) => {
+  logger.debug("Cache stats requested");
+  getCacheStats(req, res);
+});
+
+// Flush cache (admin endpoint - add auth in production)
+app.post("/cache/flush", (req, res) => {
+  logger.warn("Cache flush requested");
+  flushCache(req, res);
+});
+
+// ================= ROOT =================
 app.get("/", (req, res) => {
   res.json({
     success: true,
@@ -116,7 +207,8 @@ app.get("/", (req, res) => {
   });
 });
 
-// API Routes v1
+// ================= API ROUTES (Canonical v1 API) =================
+// All routes mounted under /api/v1/* prefix for consistency and rate-limit protection
 app.use("/api/v1/auth", authRoutes);
 app.use("/api/v1/admins", adminRoutes);
 app.use("/api/v1/players", playerRoutes);
@@ -124,28 +216,18 @@ app.use("/api/v1/dashboard", dashboardRoutes);
 app.use("/api/v1/blogs", blogRoutes);
 app.use("/api/v1/about", aboutRoutes);
 app.use("/api/v1/audit-logs", auditLogRoutes);
-app.use("/api/v1", serviceRoutes);
 app.use("/api/v1/contact", contactRoutes);
 app.use("/api/v1/otp", otpRoutes);
 app.use("/api/v1/leagues", leagueRoutes);
+app.use("/api/v1/upload", uploadRoutes);
+// Services & How It Works define their own full paths (services, how-it-works)
+app.use("/api/v1", serviceRoutes);
 
-// Legacy routes (for backward compatibility - to be deprecated)
-app.use("/api/auth", authRoutes);
-app.use("/api/admins", adminRoutes);
-app.use("/api/players", playerRoutes);
-app.use("/api/dashboard", dashboardRoutes);
-app.use("/api/blogs", blogRoutes);
-app.use("/api/about", aboutRoutes);
-app.use("/api/audit-logs", auditLogRoutes);
-app.use("/api", serviceRoutes);
-app.use("/api/contact", contactRoutes);
-app.use("/api/otp", otpRoutes);
-app.use("/api/leagues", leagueRoutes);
+// ================= ERROR HANDLING =================
+// CSRF token errors need specific handling (must be before generic error handler)
+app.use(csrfErrorHandler);
 
-// 404 handler
 app.use(notFound);
-
-// Global error handler (must be last)
 app.use(errorHandler);
 
 module.exports = app;

@@ -24,7 +24,7 @@ const apiLimiter = rateLimit({
 // Strict rate limiter for authentication routes
 const authLimiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
-  max: 5, // Limit each IP to 5 login attempts per windowMs
+  max: process.env.NODE_ENV === 'development' ? 1000 : 5, // Limit each IP to 1000 login attempts in development, 5 in production
   message: {
     success: false,
     message: 'Too many login attempts from this IP, please try again after 15 minutes',
@@ -33,6 +33,7 @@ const authLimiter = rateLimit({
   legacyHeaders: false,
   skipSuccessfulRequests: true, // Don't count successful requests
 });
+
 
 // Create/update operations rate limiter
 const createLimiter = rateLimit({
@@ -46,8 +47,21 @@ const createLimiter = rateLimit({
   legacyHeaders: false,
 });
 
+// Strict rate limiter for uploads (Max 10 uploads per IP per minute)
+const uploadLimiter = rateLimit({
+  windowMs: 60 * 1000, // 1 minute
+  max: 10, // Limit each IP to 10 uploads per minute
+  message: {
+    success: false,
+    message: 'Too many upload attempts from this IP, please try again after a minute',
+  },
+  standardHeaders: true,
+  legacyHeaders: false,
+});
+
 module.exports = {
   apiLimiter,
   authLimiter,
   createLimiter,
+  uploadLimiter,
 };
